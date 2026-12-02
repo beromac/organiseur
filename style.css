@@ -1,0 +1,28 @@
+:root{--fond:#f4f5f2;--carte:#fff;--texte:#1c2428;--doux:#667278;--accent:#1f4e5f;--alerte:#b3362c}
+@media(prefers-color-scheme:dark){:root{--fond:#14191c;--carte:#1f262a;--texte:#e8ecee;--doux:#9aa8ae;--accent:#5fa8c0;--alerte:#ef7b70}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 system-ui,sans-serif;background:var(--fond);color:var(--texte);padding-bottom:90px}
+header,nav,main{max-width:900px;margin:auto;padding:0 16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+h1{font-size:1.3rem}h2{font-size:1rem;color:var(--doux)}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid #8886;border-radius:8px;background:var(--carte);padding:9px 12px}
+button{cursor:pointer}
+nav{display:flex;gap:6px;overflow-x:auto}
+nav button{white-space:nowrap;flex:none;padding:7px 8px;font-size:.88rem}
+nav button.actif{background:var(--accent);color:var(--fond);border-color:var(--accent)}
+.carte{background:var(--carte);border-radius:10px;padding:12px;margin:10px 0;display:flex;gap:10px;align-items:flex-start}
+.carte .corps{flex:1;min-width:0;cursor:pointer;overflow-wrap:anywhere}
+.carte small{display:block;color:var(--doux)}
+.retard small,.urgent strong{color:var(--alerte)}
+.fait strong,.coche{text-decoration:line-through;opacity:.6}
+input[type=checkbox]{width:20px;height:20px;flex:none}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:10px}
+.postit{min-height:140px;padding:12px;border-radius:4px;color:#222;white-space:pre-wrap;overflow-wrap:anywhere;cursor:pointer;box-shadow:0 2px 6px #0003}
+label{display:block;margin:10px 0}
+label>input:not([type=checkbox]),label>select,label>textarea{display:block;width:100%}
+label.ligne{display:flex;gap:8px;align-items:center}
+dialog{width:min(480px,94vw);border:0;border-radius:12px;background:var(--fond);color:var(--texte)}
+.actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.principal{background:var(--accent);color:var(--fond)}
+#ajout{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;font-size:30px;padding:0;background:var(--accent);color:var(--fond)}
+#etat{font-size:.8rem}
